@@ -6,6 +6,7 @@
 export { HeroSection } from './components/HeroSection'
 export { HighlightsBar } from './components/HighlightsBar'
 export { VisionSection } from './components/VisionSection'
+export { AboutSection } from './components/AboutSection'
 export { CaseStudyCard, CaseStudiesGrid } from './components/CaseStudyCard'
 
 // Data

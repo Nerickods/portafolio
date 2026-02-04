@@ -14,44 +14,52 @@ interface ProcessPhase {
 
 const PROCESS_DATA: ProcessPhase[] = [
     {
-        title: "Perfect Match",
+        title: "Sincronización Total",
         subtitle: "Discovery Call",
         image: "/images/process/phase1-match.png",
         phase: "Fase 01",
-        description: "Una video llamada para conectar, entender tu visión y asegurar que somos el equipo ideal para tu proyecto.",
+        description: "No empezamos con código, empezamos con visión. Una sesión profunda para alinear objetivos, entender tu 'por qué' y asegurar que somos el tech-partner que necesitas.",
         icon: "🤝"
     },
     {
-        title: "Blueprint & Strategy",
+        title: "Blueprint Estratégico",
         subtitle: "Arquitectura",
         image: "/images/process/phase2-strategy.png",
         phase: "Fase 02",
-        description: "Diseñamos el plan maestro. Definimos requerimientos técnicos, arquitectura y roadmap detallado.",
+        description: "Antes de poner un ladrillo, diseñamos el plano. Definimos stack tecnológico, modelo de datos y roadmap para blindar el proyecto contra deuda técnica.",
         icon: "🗺️"
     },
     {
-        title: "Liquid Design",
-        subtitle: "UI/UX Experience",
+        title: "Validación Visual",
+        subtitle: "MVP Design",
         image: "/images/process/phase3-design.png",
         phase: "Fase 03",
-        description: "Creamos interfaces que cautivan. Diseño visual de alto impacto con la estética Liquid Glass.",
+        description: "Transformamos abstractos en tangibles. Prototipos interactivos y diseño 'Liquid Glass' para validar la experiencia de usuario antes de escribir una sola línea de código.",
         icon: "🎨"
     },
     {
-        title: "Feature-First Dev",
-        subtitle: "Construcción",
+        title: "Ingeniería de Precisión",
+        subtitle: "Desarrollo",
         image: "/images/process/phase4-dev.png",
         phase: "Fase 04",
-        description: "Código limpio y escalable con Next.js 16. Desarrollo modular enfocado en estabilidad y velocidad.",
+        description: "Construcción modular con Next.js 16. Código limpio, tipado estricto y optimizado para velocidad. Calidad industrial, no de agencia promedio.",
         icon: "⚡"
     },
     {
-        title: "Global Launch",
-        subtitle: "Despliegue",
+        title: "Despegue Global",
+        subtitle: "Lanzamiento",
         image: "/images/process/phase5-launch.png",
         phase: "Fase 05",
-        description: "Despliegue a producción, configuración de analíticas y optimización SEO para impacto global.",
+        description: "Entrega llave en mano. Configuración de producción, analíticas, SEO técnico y optimización de performance. Tu idea, viva y escalando.",
         icon: "🚀"
+    },
+    {
+        title: "Evolución Continua",
+        subtitle: "Growth Partner",
+        image: "/images/process/phase1-match.png", // Reusing an image or ideally a new one if available, using phase 1 for now as fallback or circular reference
+        phase: "Fase 06",
+        description: "El lanzamiento es solo el comienzo. Monitoreo proactivo y estrategia de iteración para que tu producto crezca junto con tu negocio.",
+        icon: "🔄"
     },
 ];
 
@@ -144,7 +152,7 @@ export function E2EWorkflowSlider() {
 
             el.style.opacity = opacity.toString();
             el.style.transform = `scale(${scale})`;
-            el.style.zIndex = Math.round(opacity * 10).toString();
+            // Removed dynamic z-index to prevent covering content
         });
 
         contentRef.current.forEach((el, index) => {
@@ -295,15 +303,15 @@ export function E2EWorkflowSlider() {
                                 alt={data.title}
                                 className="w-full h-full object-cover"
                             />
-                            <div className="absolute inset-0 bg-slate-950/70" />
-                            <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-transparent to-slate-950/40" />
+                            <div className="absolute inset-0 bg-slate-950/30" />
+                            <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/60 to-transparent" />
                         </div>
                     );
                 })}
             </div>
 
             {/* Content Layer */}
-            <div className="absolute inset-0 w-full h-full pointer-events-none flex items-center justify-center">
+            <div className="absolute inset-0 w-full h-full pointer-events-none flex items-center justify-center z-10">
                 {indices.map((i) => {
                     const data = getProcessData(i);
                     return (
@@ -313,7 +321,7 @@ export function E2EWorkflowSlider() {
                                 if (el) contentRef.current.set(i, el);
                                 else contentRef.current.delete(i);
                             }}
-                            className="absolute inset-x-0 px-4 text-center will-change-transform opacity-0 max-w-4xl mx-auto"
+                            className="absolute inset-x-0 px-4 text-center will-change-transform opacity-0 max-w-4xl mx-auto drop-shadow-2xl"
                         >
                             {/* Custom visual elements for process */}
                             <div className="inline-flex items-center gap-2 mb-6 px-4 py-2 rounded-full border border-cyan-500/30 bg-cyan-500/10 backdrop-blur-md">

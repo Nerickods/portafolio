@@ -11,9 +11,10 @@ interface NavItem {
 }
 
 const navItems: NavItem[] = [
-    { label: 'Inicio', href: '/' },
-    { label: 'Trabajo', href: '/work' },
-    { label: 'Sobre Mí', href: '/about' },
+    { label: 'Inicio', href: '#hero' },
+    { label: 'Sobre Mí', href: '#about' },
+    { label: 'Trabajo', href: '#work' },
+    { label: 'Vision', href: '#vision' },
 ]
 
 interface NavbarProps {
@@ -23,7 +24,7 @@ interface NavbarProps {
 
 export function Navbar({
     ctaText = 'Agendar Llamada',
-    ctaHref = '/contact'
+    ctaHref = '#contact'
 }: NavbarProps) {
     const [isScrolled, setIsScrolled] = useState(false)
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)

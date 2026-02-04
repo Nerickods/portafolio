@@ -1,78 +1,33 @@
-import { HeroSection, VisionSection, CaseStudiesGrid, projects } from '@/features/portfolio'
-import { GlassCard, LinkButton, SectionBackground, SectionTransition } from '@/shared/components'
+import { HeroSection, VisionSection, AboutSection, CaseStudiesGrid, projects } from '@/features/portfolio'
+import { LinkButton, SectionBackground, SectionTransition } from '@/shared/components'
 
 export default function HomePage() {
   return (
     <>
       {/* Hero Section - 40% del impacto */}
-      <HeroSection />
+      <section id="hero">
+        <HeroSection />
+      </section>
 
       {/* Vision Section - AI Opportunity */}
-      <VisionSection />
+      <section id="vision">
+        <VisionSection />
+      </section>
+
+      {/* About Section - 20% del impacto */}
+      <AboutSection />
 
       {/* Case Studies Grid - 35% del impacto */}
-      <CaseStudiesGrid
-        projects={projects}
-        title="Mi Trabajo"
-        subtitle="Proyectos que demuestran mi pasión por crear experiencias digitales excepcionales"
-      />
-
-      {/* CTA Section - 15% del impacto */}
-      <section className="relative py-20 overflow-hidden">
-        {/* Background CTA - Subtle */}
-        <SectionBackground
-          src="/images/backgrounds/contact-bg.png"
-          alt="Contact background decoration"
-          overlayOpacity={0.4}
-          blur
+      <section id="work">
+        <CaseStudiesGrid
+          projects={projects}
+          title="Mi Trabajo"
+          subtitle="Proyectos que demuestran mi pasión por crear experiencias digitales excepcionales"
         />
-
-        <SectionTransition delay={0.2} className="section-container relative z-10">
-          <div className="glass-card-premium p-8 md:p-12 text-center relative overflow-hidden">
-            {/* Decorative gradient */}
-            <div className="absolute inset-0 bg-gradient-to-r from-cyan-500/10 via-transparent to-blue-500/10" />
-
-            <div className="relative z-10">
-              <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-                ¿Sientes que es el momento?
-              </h2>
-              <p className="text-slate-400 text-lg max-w-2xl mx-auto mb-8">
-                Tu idea merece ser construida con la misma pasión con la que tú la imaginas. Empecemos hoy mismo.
-              </p>
-
-              <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-                <LinkButton href="/contact" variant="solid" size="lg">
-                  Agendar una llamada
-                  <svg
-                    className="ml-2 w-5 h-5"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
-                    />
-                  </svg>
-                </LinkButton>
-
-                <LinkButton href="/about" variant="glow" size="lg">
-                  Conoce más sobre mí
-                </LinkButton>
-              </div>
-            </div>
-
-            {/* Decorative orbs */}
-            <div className="absolute -top-20 -left-20 w-40 h-40 bg-cyan-500/20 rounded-full blur-3xl" />
-            <div className="absolute -bottom-20 -right-20 w-40 h-40 bg-blue-500/20 rounded-full blur-3xl" />
-          </div>
-        </SectionTransition>
       </section>
 
       {/* Services/What I Do Section */}
-      <section className="relative py-20 overflow-hidden">
+      <section id="services" className="relative py-20 overflow-hidden">
         <SectionBackground
           src="/images/backgrounds/services-bg-v2.png"
           alt="Services background architectural"
@@ -128,6 +83,60 @@ export default function HomePage() {
                 Decisiones estratégicas para tu stack tecnológico. Te ayudo a elegir las herramientas correctas y a evitar errores costosos.
               </p>
             </div>
+          </div>
+        </SectionTransition>
+      </section>
+
+      {/* CTA Section - 15% del impacto */}
+      <section id="contact" className="relative py-20 overflow-hidden">
+        {/* Background CTA - Subtle */}
+        <SectionBackground
+          src="/images/backgrounds/contact-bg.png"
+          alt="Contact background decoration"
+          overlayOpacity={0.4}
+          blur
+        />
+
+        <SectionTransition delay={0.2} className="section-container relative z-10">
+          <div className="glass-card-premium p-8 md:p-12 text-center relative overflow-hidden">
+            {/* Decorative gradient */}
+            <div className="absolute inset-0 bg-gradient-to-r from-cyan-500/10 via-transparent to-blue-500/10" />
+
+            <div className="relative z-10">
+              <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
+                ¿Sientes que es el momento?
+              </h2>
+              <p className="text-slate-400 text-lg max-w-2xl mx-auto mb-8">
+                Tu idea merece ser construida con la misma pasión con la que tú la imaginas. Empecemos hoy mismo.
+              </p>
+
+              <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <LinkButton href="#contact" variant="solid" size="lg">
+                  Agendar una llamada
+                  <svg
+                    className="ml-2 w-5 h-5"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth={2}
+                      d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
+                    />
+                  </svg>
+                </LinkButton>
+
+                <LinkButton href="#about" variant="glow" size="lg">
+                  Conoce más sobre mí
+                </LinkButton>
+              </div>
+            </div>
+
+            {/* Decorative orbs */}
+            <div className="absolute -top-20 -left-20 w-40 h-40 bg-cyan-500/20 rounded-full blur-3xl" />
+            <div className="absolute -bottom-20 -right-20 w-40 h-40 bg-blue-500/20 rounded-full blur-3xl" />
           </div>
         </SectionTransition>
       </section>
