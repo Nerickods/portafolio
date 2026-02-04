@@ -1,0 +1,23 @@
+/**
+ * 🎨 Portfolio Feature Exports
+ */
+
+// Components
+export { HeroSection } from './components/HeroSection'
+export { HighlightsBar } from './components/HighlightsBar'
+export { VisionSection } from './components/VisionSection'
+export { CaseStudyCard, CaseStudiesGrid } from './components/CaseStudyCard'
+
+// Data
+export { projects, getProjectBySlug, getAllProjectSlugs } from './data/projects'
+
+// Types
+export type {
+    Project,
+    ProjectImage,
+    ProjectResult,
+    ProjectCategory,
+    Skill,
+    TimelineItem,
+    ContactFormData,
+} from './types'
