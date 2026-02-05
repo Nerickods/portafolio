@@ -1,3 +1,23 @@
+# Changelog - 2026-02-04
+
+## ✨ Global Glowing Effect & UI Polish
+Se implementó un efecto de "resplandor interactivo" (Glowing Effect) en color Cyan/Celeste Brillante para unificar la identidad visual y premium del sitio.
+
+### 🌟 Componentes Interactivos (Glowing Effect)
+- **Home Vision Grid**: Aplicado a las cards de Arquitectura Frontend, Diseño y Consultoría.
+- **About Skills**: Aplicado a las secciones de Desarrollo, Diseño y Herramientas.
+- **About Values**: Aplicado a los 4 pilares de valores.
+- **Profile Image**: Contenedor de foto profesional con borde brillante interactivo.
+- **E2E Slider**: Contenedor principal del workflow ahora tiene el efecto de resplandor.
+- **CTA Final**: Card de llamada a la acción con pulso y glow cyan.
+
+### 🛠️ Mejoras Técnicas
+- **Node.js**: Actualización de entorno a Node v20 para compatibilidad completa con Next.js 16.
+- **Componentes**: Creación de `src/shared/components/ui/glowing-effect.tsx` con variantes personalizables.
+- **Refactor**: Limpieza de `glass-card` antiguos en favor de la nueva arquitectura de `GlowingEffect`.
+
+---
+
 # Changelog - 2026-02-03
 
 ## 🎨 Visual Restyling & "Liquid Glass" Evolution
