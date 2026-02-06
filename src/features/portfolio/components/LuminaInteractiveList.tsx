@@ -47,33 +47,33 @@ export function LuminaInteractiveList() {
 
         const slides = [
             {
-                title: "En la Oscuridad",
-                description: "Antes de la IA, estábamos limitados por la velocidad de nuestros dedos. El código era manual, la visión estaba restringida.",
+                title: "El Cuello de Botella",
+                description: "Antes, la innovación era costosa. Validar una idea requería meses de desarrollo y un presupuesto que mataba proyectos antes de nacer.",
                 media: "/images/vision/vision_darkness_1770192366548.png"
             },
             {
-                title: "La Primera Chispa",
-                description: "Algo cambió. Una nueva forma de inteligencia despertó. No para reemplazarnos, sino para encender nuestro potencial.",
+                title: "El Despertar",
+                description: "Pero el paradigma cambió. La inteligencia artificial no llegó para escribir código por mí, sino para eliminar la fricción entre tu visión y el mercado.",
                 media: "/images/vision/vision_spark_1770192390146.png"
             },
             {
-                title: "Fuego Controlado",
-                description: "No es destrucción, es energía. Como el fuego, la IA requiere maestría. En las manos correctas, forja imperios.",
+                title: "Maestría Digital",
+                description: "No es magia, es ingeniería avanzada. He dominado estas herramientas para que tú no tengas que preocuparte por el 'cómo', sino por el 'qué'.",
                 media: "/images/vision/vision_fire_1770192411318.png"
             },
             {
-                title: "El Avance de la Tribu",
-                description: "Aquellos que adoptan el fuego, lideran. La ventaja competitiva ya no es el 'qué', es la velocidad del 'cómo'.",
+                title: "Liderando el Cambio",
+                description: "El mercado no espera. Hoy ganan los que se atreven a construir rápido y fallar barato. Esa es mi especialidad.",
                 media: "/images/vision/vision_tribe_1770192429510.png"
             },
             {
-                title: "La Forja Digital",
-                description: "Ahora construimos a la velocidad del pensamiento. Sistemas complejos nacen en días, no meses. Es alquimia moderna.",
+                title: "Producción Sin Límites",
+                description: "Construyo a la velocidad de la estrategia. Si puedes imaginar el modelo de negocio, puedo materializar la plataforma en días.",
                 media: "/images/vision/vision_forge_1770192484871.png"
             },
             {
-                title: "Amanecer Infinito",
-                description: "La barrera técnica ha caído. Tu visión es el único límite. Bienvenido a la era de la creación sin fricción.",
+                title: "El Siguiente Paso",
+                description: "Las reglas del juego cambiaron a tu favor. Ya no necesitas un ejército de desarrolladores, solo necesitas al aliado correcto. ¿Estás listo para liderar tu industria?",
                 media: "/images/vision/vision_dawn_1770192605237.png"
             }
         ];
@@ -426,17 +426,21 @@ export function LuminaInteractiveList() {
                 
                 .slide-content { 
                     position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); 
-                    text-align: center; z-index: 10; width: 100%; max-width: 800px; padding: 0 20px;
+                    text-align: center; z-index: 10; width: 100%; max-width: 900px; padding: 40px;
                     pointer-events: none; /* Let clicks pass through to canvas if needed, or handle navigation separately */
+                    background: radial-gradient(circle, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0) 70%); /* Subtle backing for readability */
                 }
                 .slide-title { 
                     font-family: var(--font-display); font-size: clamp(3rem, 8vw, 6rem); 
                     line-height: 1; margin: 0 0 20px 0; font-weight: 400; 
+                    text-shadow: 0 4px 10px rgba(0,0,0,0.5); /* Strong shadow for contrast */
                     /* splitText spans will be children */
                 }
                 .slide-description { 
-                    font-family: var(--font-sans); font-size: clamp(1rem, 1.5vw, 1.2rem); 
-                    color: var(--color-text-muted); max-width: 600px; margin: 0 auto; line-height: 1.6; 
+                    font-family: var(--font-sans); font-size: clamp(1rem, 1.5vw, 1.3rem); 
+                    color: rgba(255, 255, 255, 0.9); max-width: 700px; margin: 0 auto; line-height: 1.6; 
+                    text-shadow: 0 2px 4px rgba(0,0,0,0.8); /* Critical for readability on busy backgrounds */
+                    font-weight: 400;
                 }
 
                 .slide-number, .slide-total {

@@ -1,4 +1,4 @@
-import { HeroSection, VisionSection, AboutSection, CaseStudiesGrid, projects } from '@/features/portfolio'
+import { ExperienceHero, VisionSection, AboutSection, CaseStudiesGrid, projects } from '@/features/portfolio'
 import { LinkButton, SectionBackground, SectionTransition } from '@/shared/components'
 import { GlowingEffect } from '@/shared/components/ui/glowing-effect'
 
@@ -7,7 +7,7 @@ export default function HomePage() {
     <>
       {/* Hero Section - 40% del impacto */}
       <section id="hero">
-        <HeroSection />
+        <ExperienceHero />
       </section>
 
       {/* Vision Section - AI Opportunity */}

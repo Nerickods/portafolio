@@ -3,6 +3,7 @@
  */
 
 // Components
+export { ExperienceHero } from './components/ExperienceHero'
 export { HeroSection } from './components/HeroSection'
 export { HighlightsBar } from './components/HighlightsBar'
 export { VisionSection } from './components/VisionSection'

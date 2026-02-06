@@ -10,6 +10,16 @@
 /* ================================
    🌙 CSS Variables - Dark Mode Default
    ================================ */
+@keyframes loading-slide {
+  0% {
+    transform: translateX(-100%);
+  }
+
+  100% {
+    transform: translateX(100%);
+  }
+}
+
 :root {
   /* Fondos */
   --bg-primary: #0f172a;
